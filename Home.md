@@ -16,7 +16,7 @@
 
 To Install, please use PIP
 
-`pip install Pyarser
+`pip install Pyarser`
 ###Link Functions
 
 These functions interact directly with a given link, for fast, easy web searching and scraping.
